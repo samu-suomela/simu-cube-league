@@ -1,15 +1,27 @@
 [
   {
     "player": 1,
-    "opponent": 5,
+    "opponent": 4,
     "n_matches": 1,
-    "match_wins": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 1,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.3333333333333333
+  },
+  {
+    "player": 1,
+    "opponent": 5,
+    "n_matches": 2,
+    "match_wins": 2,
     "match_losses": 0,
     "match_draws": 0,
-    "game_wins": 2,
+    "game_wins": 4,
     "game_losses": 1,
     "match_win_rate": 1.0,
-    "game_win_rate": 0.6666666666666666
+    "game_win_rate": 0.8
   },
   {
     "player": 1,
@@ -26,14 +38,50 @@
   {
     "player": 1,
     "opponent": 12,
+    "n_matches": 2,
+    "match_wins": 1,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 3,
+    "game_losses": 2,
+    "match_win_rate": 0.5,
+    "game_win_rate": 0.6
+  },
+  {
+    "player": 2,
+    "opponent": 4,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 1,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.3333333333333333
+  },
+  {
+    "player": 2,
+    "opponent": 5,
     "n_matches": 1,
     "match_wins": 1,
     "match_losses": 0,
     "match_draws": 0,
     "game_wins": 2,
-    "game_losses": 0,
+    "game_losses": 1,
     "match_win_rate": 1.0,
-    "game_win_rate": 1.0
+    "game_win_rate": 0.6666666666666666
+  },
+  {
+    "player": 2,
+    "opponent": 6,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 1,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.3333333333333333
   },
   {
     "player": 2,
@@ -85,6 +133,42 @@
   },
   {
     "player": 3,
+    "opponent": 8,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 0,
+    "match_win_rate": 1.0,
+    "game_win_rate": 1.0
+  },
+  {
+    "player": 3,
+    "opponent": 9,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 1,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.3333333333333333
+  },
+  {
+    "player": 3,
+    "opponent": 10,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 1,
+    "match_win_rate": 1.0,
+    "game_win_rate": 0.6666666666666666
+  },
+  {
+    "player": 3,
     "opponent": 11,
     "n_matches": 1,
     "match_wins": 0,
@@ -94,6 +178,30 @@
     "game_losses": 2,
     "match_win_rate": 0.0,
     "game_win_rate": 0.3333333333333333
+  },
+  {
+    "player": 4,
+    "opponent": 1,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 1,
+    "match_win_rate": 1.0,
+    "game_win_rate": 0.6666666666666666
+  },
+  {
+    "player": 4,
+    "opponent": 2,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 1,
+    "match_win_rate": 1.0,
+    "game_win_rate": 0.6666666666666666
   },
   {
     "player": 4,
@@ -121,6 +229,18 @@
   },
   {
     "player": 4,
+    "opponent": 13,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 1,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.3333333333333333
+  },
+  {
+    "player": 4,
     "opponent": 14,
     "n_matches": 1,
     "match_wins": 1,
@@ -134,6 +254,18 @@
   {
     "player": 5,
     "opponent": 1,
+    "n_matches": 2,
+    "match_wins": 0,
+    "match_losses": 2,
+    "match_draws": 0,
+    "game_wins": 1,
+    "game_losses": 4,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.2
+  },
+  {
+    "player": 5,
+    "opponent": 2,
     "n_matches": 1,
     "match_wins": 0,
     "match_losses": 1,
@@ -142,6 +274,18 @@
     "game_losses": 2,
     "match_win_rate": 0.0,
     "game_win_rate": 0.3333333333333333
+  },
+  {
+    "player": 5,
+    "opponent": 7,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 0,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.0
   },
   {
     "player": 5,
@@ -169,6 +313,18 @@
   },
   {
     "player": 6,
+    "opponent": 2,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 1,
+    "match_win_rate": 1.0,
+    "game_win_rate": 0.6666666666666666
+  },
+  {
+    "player": 6,
     "opponent": 4,
     "n_matches": 1,
     "match_wins": 1,
@@ -182,6 +338,30 @@
   {
     "player": 6,
     "opponent": 7,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 0,
+    "match_win_rate": 1.0,
+    "game_win_rate": 1.0
+  },
+  {
+    "player": 6,
+    "opponent": 12,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 0,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.0
+  },
+  {
+    "player": 6,
+    "opponent": 13,
     "n_matches": 1,
     "match_wins": 1,
     "match_losses": 0,
@@ -217,7 +397,55 @@
   },
   {
     "player": 7,
+    "opponent": 5,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 0,
+    "match_win_rate": 1.0,
+    "game_win_rate": 1.0
+  },
+  {
+    "player": 7,
     "opponent": 6,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 0,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.0
+  },
+  {
+    "player": 7,
+    "opponent": 12,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 0,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.0
+  },
+  {
+    "player": 7,
+    "opponent": 13,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 0,
+    "match_win_rate": 1.0,
+    "game_win_rate": 1.0
+  },
+  {
+    "player": 8,
+    "opponent": 3,
     "n_matches": 1,
     "match_wins": 0,
     "match_losses": 1,
@@ -253,19 +481,55 @@
   },
   {
     "player": 8,
-    "opponent": 15,
+    "opponent": 14,
     "n_matches": 1,
     "match_wins": 0,
-    "match_losses": 0,
-    "match_draws": 1,
+    "match_losses": 1,
+    "match_draws": 0,
     "game_wins": 1,
-    "game_losses": 1,
+    "game_losses": 2,
     "match_win_rate": 0.0,
-    "game_win_rate": 0.5
+    "game_win_rate": 0.3333333333333333
+  },
+  {
+    "player": 8,
+    "opponent": 15,
+    "n_matches": 2,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 1,
+    "game_wins": 2,
+    "game_losses": 3,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.4
   },
   {
     "player": 9,
     "opponent": 1,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 0,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.0
+  },
+  {
+    "player": 9,
+    "opponent": 3,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 1,
+    "match_win_rate": 1.0,
+    "game_win_rate": 0.6666666666666666
+  },
+  {
+    "player": 9,
+    "opponent": 10,
     "n_matches": 1,
     "match_wins": 0,
     "match_losses": 1,
@@ -290,18 +554,42 @@
   {
     "player": 9,
     "opponent": 15,
+    "n_matches": 2,
+    "match_wins": 1,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 2,
+    "match_win_rate": 0.5,
+    "game_win_rate": 0.5
+  },
+  {
+    "player": 10,
+    "opponent": 3,
     "n_matches": 1,
     "match_wins": 0,
     "match_losses": 1,
     "match_draws": 0,
-    "game_wins": 0,
+    "game_wins": 1,
     "game_losses": 2,
     "match_win_rate": 0.0,
-    "game_win_rate": 0.0
+    "game_win_rate": 0.3333333333333333
   },
   {
     "player": 10,
     "opponent": 8,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 0,
+    "match_win_rate": 1.0,
+    "game_win_rate": 1.0
+  },
+  {
+    "player": 10,
+    "opponent": 9,
     "n_matches": 1,
     "match_wins": 1,
     "match_losses": 0,
@@ -334,6 +622,18 @@
     "game_losses": 2,
     "match_win_rate": 0.0,
     "game_win_rate": 0.0
+  },
+  {
+    "player": 10,
+    "opponent": 14,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 0,
+    "match_win_rate": 1.0,
+    "game_win_rate": 1.0
   },
   {
     "player": 11,
@@ -374,14 +674,38 @@
   {
     "player": 12,
     "opponent": 1,
-    "n_matches": 1,
-    "match_wins": 0,
+    "n_matches": 2,
+    "match_wins": 1,
     "match_losses": 1,
     "match_draws": 0,
-    "game_wins": 0,
-    "game_losses": 2,
-    "match_win_rate": 0.0,
-    "game_win_rate": 0.0
+    "game_wins": 2,
+    "game_losses": 3,
+    "match_win_rate": 0.5,
+    "game_win_rate": 0.4
+  },
+  {
+    "player": 12,
+    "opponent": 6,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 0,
+    "match_win_rate": 1.0,
+    "game_win_rate": 1.0
+  },
+  {
+    "player": 12,
+    "opponent": 7,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 0,
+    "match_win_rate": 1.0,
+    "game_win_rate": 1.0
   },
   {
     "player": 12,
@@ -409,7 +733,43 @@
   },
   {
     "player": 13,
+    "opponent": 4,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 1,
+    "match_win_rate": 1.0,
+    "game_win_rate": 0.6666666666666666
+  },
+  {
+    "player": 13,
     "opponent": 5,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 0,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.0
+  },
+  {
+    "player": 13,
+    "opponent": 6,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 0,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.0
+  },
+  {
+    "player": 13,
+    "opponent": 7,
     "n_matches": 1,
     "match_wins": 0,
     "match_losses": 1,
@@ -468,28 +828,64 @@
     "game_win_rate": 0.0
   },
   {
-    "player": 15,
+    "player": 14,
     "opponent": 8,
-    "n_matches": 1,
-    "match_wins": 0,
-    "match_losses": 0,
-    "match_draws": 1,
-    "game_wins": 1,
-    "game_losses": 1,
-    "match_win_rate": 0.0,
-    "game_win_rate": 0.5
-  },
-  {
-    "player": 15,
-    "opponent": 9,
     "n_matches": 1,
     "match_wins": 1,
     "match_losses": 0,
     "match_draws": 0,
     "game_wins": 2,
-    "game_losses": 0,
+    "game_losses": 1,
     "match_win_rate": 1.0,
-    "game_win_rate": 1.0
+    "game_win_rate": 0.6666666666666666
+  },
+  {
+    "player": 14,
+    "opponent": 10,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 0,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.0
+  },
+  {
+    "player": 14,
+    "opponent": 15,
+    "n_matches": 1,
+    "match_wins": 0,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 1,
+    "game_losses": 2,
+    "match_win_rate": 0.0,
+    "game_win_rate": 0.3333333333333333
+  },
+  {
+    "player": 15,
+    "opponent": 8,
+    "n_matches": 2,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 1,
+    "game_wins": 3,
+    "game_losses": 2,
+    "match_win_rate": 0.5,
+    "game_win_rate": 0.6
+  },
+  {
+    "player": 15,
+    "opponent": 9,
+    "n_matches": 2,
+    "match_wins": 1,
+    "match_losses": 1,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 2,
+    "match_win_rate": 0.5,
+    "game_win_rate": 0.5
   },
   {
     "player": 15,
@@ -502,5 +898,17 @@
     "game_losses": 2,
     "match_win_rate": 0.0,
     "game_win_rate": 0.0
+  },
+  {
+    "player": 15,
+    "opponent": 14,
+    "n_matches": 1,
+    "match_wins": 1,
+    "match_losses": 0,
+    "match_draws": 0,
+    "game_wins": 2,
+    "game_losses": 1,
+    "match_win_rate": 1.0,
+    "game_win_rate": 0.6666666666666666
   }
 ]
